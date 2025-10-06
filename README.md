@@ -1,4 +1,4 @@
-The Man Who Introduced Me to Bitcoin
+The Man Who Introduced Me to Bitcoin.
 It was a chilly evening in late 2017 when I first met Kahoob. I was at a local coffee shop, nursing a lukewarm latte and scrolling through my phone, when he plopped down at the table next to me. He had an air of confidence about him, with a wild mane of curly hair and a penchant for colorful shirts that seemed to reflect his vibrant personality. I couldn’t help but overhear snippets of his conversation with the barista, who looked both intrigued and confused by his animated explanations about something called Bitcoin.
 
 Curiosity piqued, I leaned in a little closer, pretending to be engrossed in my phone. Kahoob was talking about how Bitcoin was revolutionizing the financial world, how it was decentralized and free from government control. I had heard the term before but had never really understood what it meant. As he continued to speak, I felt a spark of interest ignite within me.
